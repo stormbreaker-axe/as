@@ -1,0 +1,9 @@
+# private work files, never pushed
+.cloud-attachments/
+.freebuff/
+
+# system files
+.DS_Store
+Thumbs.db
+desktop.ini
+*.log

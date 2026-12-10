@@ -1,0 +1,455 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<meta name="robots" content="noindex, nofollow, noarchive" />
+<meta name="theme-color" content="#101522" />
+<title>A Thousand Little Moments — for Shehina</title>
+<meta name="description" content="A private story of Ameen and Shehina." />
+
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Inter:wght@300;400;500&family=Caveat:wght@400;500;600&family=Noto+Serif+Malayalam:wght@400&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+
+<div class="progress" aria-hidden="true"><span id="progressBar"></span></div>
+
+<header class="topbar" id="topbar">
+  <a class="monogram" href="#opening" aria-label="Back to the top">
+    <span>A</span><i></i><span>S</span>
+  </a>
+  <div class="topbar-actions">
+    <button class="music-btn" id="musicBtn" type="button" aria-pressed="false" aria-label="Play our song">
+      <span class="music-icon" aria-hidden="true">
+        <span class="bar"></span><span class="bar"></span><span class="bar"></span>
+      </span>
+      <span class="music-label">Our song</span>
+    </button>
+    <button class="menu-btn" id="menuBtn" type="button" aria-expanded="false" aria-controls="menu">
+      <span class="menu-lines" aria-hidden="true"><i></i><i></i></span>
+      <span class="menu-text">Story</span>
+    </button>
+  </div>
+</header>
+
+<nav class="menu" id="menu" aria-label="Sections" hidden>
+  <div class="menu-inner">
+    <p class="menu-kicker">The story, in order</p>
+    <ol class="menu-list" id="menuList"></ol>
+    <button class="menu-close" id="menuClose" type="button">Close</button>
+  </div>
+</nav>
+
+<main>
+
+  <!-- 01 · OPENING -->
+  <section class="hero" id="opening">
+    <div class="sky" aria-hidden="true">
+      <div class="stars stars-a"></div>
+      <div class="stars stars-b"></div>
+      <div class="glow"></div>
+    </div>
+
+    <div class="hero-inner">
+      <div class="hero-lines">
+        <p class="hero-line" style="--d:.3s">Some stories begin with a hello.</p>
+        <p class="hero-line" style="--d:2.1s">Some begin with a smile.</p>
+        <p class="hero-line hero-line-long" style="--d:3.9s">Ours began somewhere between school corridors, little secrets, and two hearts that found their way to each other.</p>
+      </div>
+
+      <h1 class="hero-title" style="--d:5.6s">
+        <span class="title-top">A Thousand</span>
+        <span class="title-mid">Little</span>
+        <span class="title-bottom">Moments</span>
+      </h1>
+
+      <p class="hero-dedication" style="--d:6.6s">For Shehina, from Al Ameen.</p>
+
+      <div class="together" style="--d:6.9s">
+        <p class="together-label">Together since 08 March 2022</p>
+        <div class="together-clock" role="timer" aria-label="Time we have been together">
+          <span class="tc-unit"><span class="tc-num" data-tc="days">0000</span><span class="tc-name">days</span></span>
+          <span class="tc-dot" aria-hidden="true"></span>
+          <span class="tc-unit"><span class="tc-num" data-tc="hours">00</span><span class="tc-name">hours</span></span>
+          <span class="tc-dot" aria-hidden="true"></span>
+          <span class="tc-unit"><span class="tc-num" data-tc="minutes">00</span><span class="tc-name">minutes</span></span>
+          <span class="tc-dot" aria-hidden="true"></span>
+          <span class="tc-unit"><span class="tc-num" data-tc="seconds">00</span><span class="tc-name">seconds</span></span>
+        </div>
+        <p class="together-note">Still counting.</p>
+      </div>
+
+      <button class="btn-enter" type="button" data-scroll="#beginning" style="--d:7.2s">
+        <span>Enter Our Little World</span>
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v14m0 0 6-6m-6 6-6-6"/></svg>
+      </button>
+    </div>
+
+    <div class="hero-foot" aria-hidden="true">
+      <span class="rule"></span>
+      <span class="hero-foot-text">08 · 03 · 2022</span>
+      <span class="rule"></span>
+    </div>
+  </section>
+
+  <!-- 02 · THE BEGINNING -->
+  <section class="section beginning" id="beginning">
+    <div class="wrap">
+      <p class="kicker reveal">Chapter one</p>
+      <h2 class="h-display reveal">Before we understood<br /><em>what love was</em></h2>
+
+      <div class="beginning-grid">
+        <div class="beginning-copy">
+          <p class="lead reveal">We knew each other from fifth, sixth, seventh standard. We were children. Love was not a word we used.</p>
+          <p class="reveal">But there was something about you that always caught my attention. You were beautiful, and there was a pull I could not explain at that age. Now I look back and call it what it was — an innocent childhood crush.</p>
+          <p class="reveal">It was the start of a story neither of us knew was coming.</p>
+        </div>
+
+        <div class="confession reveal">
+          <p class="confession-label">Ninth standard · pre-exam days</p>
+          <p class="confession-text">On <strong>7 March 2022</strong>, you told me you liked me.</p>
+          <p class="confession-text">I did not answer at once. I said I would think about it.</p>
+          <p class="confession-text">That night I did not sleep much. I kept thinking about you, about a future I had never imagined before.</p>
+          <p class="confession-ml" lang="ml">എനിക്കും നിന്നെ ഇഷ്ടമാണ്</p>
+        </div>
+      </div>
+
+      <div class="calendar-block reveal">
+        <div class="calendar" id="calendar" aria-label="March 2022"></div>
+        <div class="calendar-note" id="calendarNote" aria-live="polite">
+          <p class="note-hint">Tap 7 or 8 March.</p>
+        </div>
+      </div>
+
+      <div class="date-reveal reveal">
+        <p class="date-label">Our beginning</p>
+        <p class="date-big">08 MARCH 2022</p>
+        <p class="date-sub"><em>The day our little story became ours.</em></p>
+      </div>
+
+      <div class="pause-block">
+        <div class="pause-line reveal">
+          <p>Then came a misunderstanding. We separated. We stayed apart for about ten months.</p>
+          <p>It hurt. But looking back, that time away also kept us safe — a relationship becoming known at home would have made things very difficult for you.</p>
+        </div>
+
+        <div class="letter-reunion reveal" id="reunionLetter">
+          <button class="envelope-mini" type="button" aria-expanded="false" aria-label="Open the reunion letter">
+            <span class="env-flap"></span>
+            <span class="env-body"></span>
+            <span class="env-seal">✉</span>
+          </button>
+          <div class="reunion-text">
+            <p class="reunion-title">The letter that brought you back</p>
+            <p>I wrote you a letter. In it, I accepted that the misunderstanding was partly my fault. I apologised. I asked you to message me if you still wanted to.</p>
+            <p>And you messaged.</p>
+            <p class="reunion-quote">"Sometimes, the smallest message can bring back an entire world."</p>
+            <p class="reunion-small">That day, in our Plus One year, I saw your message and I was happier than I can properly explain.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 03 · TIMELINE -->
+  <section class="section timeline-section" id="timeline">
+    <div class="wrap wrap-wide">
+      <p class="kicker reveal">Chapter two</p>
+      <h2 class="h-display reveal">Everything, <em>in order</em></h2>
+      <p class="section-note reveal">Tap a moment to open it.</p>
+      <div class="timeline" id="timelineList"></div>
+    </div>
+  </section>
+
+  <!-- 04 · SECRET SCHOOL WORLD -->
+  <section class="section school" id="school">
+    <div class="wrap">
+      <p class="kicker reveal">Chapter three</p>
+      <h2 class="h-display reveal">Our secret<br /><em>little world</em></h2>
+      <p class="lead school-lead reveal">Plus One Science. Plus Two Science. The same classroom, the same corridors — and a rule we both followed without ever saying it out loud: nobody should know.</p>
+
+      <div class="scrapbook">
+        <div class="scrap-item scrap-photo reveal">
+          <figure class="photo photo-land" data-asset="sendoff-photo" data-caption="School send-off. The last day in that uniform."></figure>
+          <p class="hand">send-off day <span>last day of school</span></p>
+        </div>
+
+        <div class="scrap-item scrap-note note-1 reveal">
+          <p class="hand">small smiles across the classroom</p>
+          <p class="hand small">no words needed</p>
+        </div>
+
+        <div class="scrap-item scrap-note note-2 reveal">
+          <p class="hand">"we need to talk"</p>
+          <p class="hand small">near the bathroom corridor, quickly, before anyone saw</p>
+        </div>
+
+        <div class="scrap-item scrap-note note-3 reveal">
+          <p class="hand">the letters</p>
+          <p class="hand small">I kept them. Then I burnt them all, because I was afraid someone would find them.</p>
+        </div>
+
+        <div class="scrap-item scrap-note note-4 reveal">
+          <p class="hand">the seminar</p>
+          <p class="hand small">I was speaking on stage. You were watching. That small memory still makes me smile.</p>
+        </div>
+      </div>
+
+      <blockquote class="big-quote reveal">
+        <p>“To everyone else, we were just two students passing through the same corridors. But somewhere between those little smiles, hidden letters, and stolen conversations, we had built our own little world.”</p>
+      </blockquote>
+
+      <div class="stranger-row reveal">
+        <span class="stranger-chip">In the corridor — strangers</span>
+        <span class="stranger-dots" aria-hidden="true"></span>
+        <span class="stranger-chip warm">In the classroom — everything</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- 05 · ZOO & BEACH -->
+  <section class="section tour" id="tour">
+    <div class="sunwash" aria-hidden="true"></div>
+    <div class="wrap">
+      <p class="kicker reveal">Chapter four</p>
+      <h2 class="h-display reveal">A little day that still<br /><em>lives in my heart</em></h2>
+      <p class="lead tour-lead reveal">Tenth standard. The school tour to Thiruvananthapuram. The zoo in the morning, the beach in the evening — and two school kids who had no idea how precious that day would become.</p>
+
+      <div class="tour-parts">
+        <article class="tour-part reveal">
+          <span class="tour-num">01</span>
+          <h3>The zoo</h3>
+          <figure class="photo" data-asset="zoo-photo" data-caption="Tenth standard. The school tour day."></figure>
+          <p>We walked together holding hands, looked at the animals, wandered wherever we felt like, and laughed at almost nothing. At one point your leg cramped and I stayed with you until it eased.</p>
+        </article>
+
+        <article class="tour-part reveal">
+          <span class="tour-num">02</span>
+          <h3>The beach</h3>
+          <div class="beach-scene" aria-hidden="true">
+            <div class="beach-sun"></div>
+            <div class="beach-sea"><span></span><span></span><span></span></div>
+            <div class="beach-sand"></div>
+          </div>
+          <p>At the beach we held hands and ran around like small children. Nothing was planned. It was just easy and happy, the way things are when you are young and someone makes you laugh.</p>
+          <p class="caption-quiet">Both days were ours, in the middle of a whole class.</p>
+        </article>
+      </div>
+
+      <p class="tour-line reveal"><em>We probably didn't realise how precious those little moments would become.</em></p>
+    </div>
+  </section>
+
+  <!-- 06 · 5 PM ROUTINE -->
+  <section class="section routine" id="routine">
+    <div class="dusk" aria-hidden="true">
+      <div class="dusk-sun"></div>
+      <div class="dusk-haze"></div>
+      <div class="terrace">
+        <span class="t-wall"></span>
+        <span class="t-post"></span>
+        <span class="t-post p2"></span>
+        <span class="t-wire"></span>
+      </div>
+    </div>
+
+    <div class="wrap routine-wrap">
+      <p class="kicker reveal">Chapter five</p>
+      <h2 class="h-display reveal">5:00 PM — <em>our little routine</em></h2>
+
+      <div class="routine-stage">
+        <div class="phone reveal" id="phone">
+          <div class="phone-screen">
+            <p class="call-status" id="callStatus">Calling…</p>
+            <p class="call-clock" id="callClock">5:00 PM</p>
+            <p class="call-name">Shehina</p>
+            <div class="call-wave" aria-hidden="true">
+              <i></i><i></i><i></i><i></i><i></i><i></i><i></i>
+            </div>
+            <p class="call-end" id="callEnd">Lasts until 6:00 PM</p>
+          </div>
+          <span class="phone-glow" aria-hidden="true"></span>
+        </div>
+
+        <div class="routine-copy">
+          <p class="routine-quote reveal">“Some people wait for special occasions. I used to wait for 5 PM.”</p>
+          <p class="reveal">Your hostel gave you a small window of phone time. So every evening, between about five and a quarter to six, I climbed to the top terrace of my college hostel and called you.</p>
+          <p class="reveal">You would begin the same way almost every time.</p>
+
+          <ol class="call-lines" id="callLines">
+            <li data-at="1"><span class="who">You</span> “Let me tell you something…”</li>
+            <li data-at="8"><span class="who">You</span> And then the whole day, in detail. Who said what. What happened in class. Something small that annoyed you.</li>
+            <li data-at="18"><span class="who">Me</span> Listening. Asking one more question so you would keep going.</li>
+            <li data-at="28"><span class="who">You</span> “Okay, and then…” — more details, more laughing.</li>
+            <li data-at="38"><span class="who">Me</span> Not wanting the clock to reach six.</li>
+          </ol>
+
+          <p class="routine-quote small reveal">“You could talk about the smallest thing that happened that day, and somehow, I would want to listen to every second of it.”</p>
+          <p class="routine-close reveal">Those were not big days. They were ordinary evenings on a terrace. They still became the part of the day I miss the most.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 07 · MILES BETWEEN US -->
+  <section class="section distance" id="distance">
+    <div class="wrap wrap-wide">
+      <p class="kicker reveal">Chapter six</p>
+      <h2 class="h-display reveal">Two colleges,<br /><em>one relationship</em></h2>
+
+      <div class="split">
+        <div class="split-side reveal">
+          <p class="split-role">Al Ameen</p>
+          <p class="split-place">College of Engineering<br />Chengannur</p>
+          <p class="split-note">BTech, Computer Science Engineering</p>
+        </div>
+
+        <div class="split-link" aria-hidden="true">
+          <span class="link-line"></span>
+          <span class="link-node"></span>
+          <span class="link-line l2"></span>
+        </div>
+
+        <div class="split-side right reveal">
+          <p class="split-role">Shehina</p>
+          <p class="split-place">St. Mary's College of Nursing<br />Thenkasi</p>
+          <p class="split-note">Our daily lives became different</p>
+        </div>
+      </div>
+
+      <p class="distance-copy reveal">Different timetables. Different hostels. Different towns. Our days did not match any more, but we stayed. We kept the same relationship through all of it.</p>
+    </div>
+  </section>
+
+  <!-- 08 · MEETING MEMORIES -->
+  <section class="section meetings" id="meetings">
+    <div class="wrap wrap-wide">
+      <p class="kicker reveal">Chapter seven</p>
+      <h2 class="h-display reveal">Our meeting<br /><em>memories</em></h2>
+      <p class="lead meetings-lead reveal">We never had many photographs together, because we always kept us private. So the few we have mean a lot to me. A long journey, and then finally, some time with you.</p>
+
+      <div class="meeting-gallery" id="meetingGallery"></div>
+
+      <p class="meeting-close reveal"><em>Every mile was worth it.</em></p>
+    </div>
+  </section>
+
+  <!-- 09 · LETTER FOR DIFFICULT DAYS -->
+  <section class="section letter-section" id="letter">
+    <div class="wrap">
+      <p class="kicker reveal">Chapter eight</p>
+      <h2 class="h-display reveal">When the world feels heavy,<br /><em>remember this</em></h2>
+      <p class="lead letter-lead reveal">Your nursing college had an affiliation problem with the Indian Nursing Council. It put your course and your future in doubt, and you had to leave that college. That was not your fault, and it was not a small thing to carry.</p>
+
+      <div class="envelope-stage reveal" id="envelopeStage">
+        <div class="envelope" id="envelope">
+          <span class="env-shadow" aria-hidden="true"></span>
+          <span class="env-back" aria-hidden="true"></span>
+          <div class="env-paper" id="envPaper">
+            <article class="letter-paper">
+              <p class="lp-date">For the days that feel too heavy</p>
+              <p class="lp-script">Shehina,</p>
+              <p>I know this year was not the one you planned. A college can tell you no, and still, that one “no” is not the shape of your whole life. It is one difficult chapter in a very long book that you are still writing.</p>
+              <p>You are not alone in this. Whatever happens next — another college, a new admission, a wait, another attempt — I am on your side of it. Not from far away, not only in messages. On your side.</p>
+              <p>I have seen how hard you work when nobody is watching. I have seen you keep going on days when it would have been easier to stop. I am proud of you for that, and I am proud of you today, without any result attached to it.</p>
+              <p>Your family wanted safety for you. Your college had its own problems. Nobody in this is the villain. But your dreams still matter, and they are not too big or too late. They are yours.</p>
+              <p>You deserve a calm mind and a soft place to land. Not pressure from me. Not more worry. If all you need some days is to talk and be heard, then that is what I will do. If you need someone to sit quietly with you, I can do that too.</p>
+              <p>You were never weak for finding this hard. You are the person who kept going anyway, and that is a different thing.</p>
+              <p>We will get through this part together. Not because everything will magically become easy, but because we will not be doing it alone.</p>
+              <p class="lp-sign">Always,<br />Ameen</p>
+            </article>
+          </div>
+          <span class="env-front" aria-hidden="true"></span>
+          <span class="env-flap-front" aria-hidden="true"></span>
+          <button class="env-open" id="envOpen" type="button">Open your letter</button>
+        </div>
+        <button class="env-close" id="envClose" type="button" hidden>Close the letter</button>
+        <p class="env-hint" id="envHint">A letter, for the days you do not want to be brave.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 10 · PHOTOGRAPHS -->
+  <section class="section gallery-section" id="gallery">
+    <div class="wrap wrap-wide">
+      <p class="kicker reveal">Chapter nine</p>
+      <h2 class="h-display reveal">Little fragments<br /><em>of forever</em></h2>
+
+      <div class="gallery" id="galleryGrid"></div>
+      <p class="gallery-note reveal">Tap a photograph to see it larger.</p>
+    </div>
+  </section>
+
+  <!-- 11 · THINGS I LOVE -->
+  <section class="section love" id="love">
+    <div class="wrap">
+      <p class="kicker reveal">Chapter ten</p>
+      <h2 class="h-display reveal">Things I love <em>about you</em></h2>
+      <ul class="love-list" id="loveList">
+        <li class="love-card reveal"><span class="love-i">01</span><p>The way you tell me even the smallest detail of your day, and never make it sound small.</p></li>
+        <li class="love-card reveal"><span class="love-i">02</span><p>Your smile. The real one, the one that comes before you say anything.</p></li>
+        <li class="love-card reveal"><span class="love-i">03</span><p>The way ordinary days stop being ordinary when you are in them.</p></li>
+        <li class="love-card reveal"><span class="love-i">04</span><p>Your patience with me, even on days when I did not deserve it.</p></li>
+        <li class="love-card reveal"><span class="love-i">05</span><p>That you stayed. When leaving would have been simpler, you stayed.</p></li>
+        <li class="love-card reveal"><span class="love-i">06</span><p>The comfort of hearing your voice at 5 PM.</p></li>
+        <li class="love-card reveal"><span class="love-i">07</span><p>The little things only I notice. I hope you know that I notice them.</p></li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- 12 · FINAL LETTER -->
+  <section class="section final" id="final">
+    <div class="sky final-sky" aria-hidden="true">
+      <div class="stars stars-a"></div>
+      <div class="stars stars-c"></div>
+      <div class="glow glow-low"></div>
+    </div>
+
+    <div class="wrap final-wrap">
+      <p class="final-line reveal">If I could choose again,<br /><em>I would still choose you.</em></p>
+
+      <article class="final-letter reveal">
+        <p class="fl-script">My Shehina,</p>
+        <p>I have been trying to work out how to write this without making it sound like a card you buy from a shop. So I am just going to say it plainly.</p>
+        <p>Thank you for being in my life. For these years. For the days that were nothing special at all, and still ended up being the days I remember most.</p>
+        <p>I miss the school days more than I expected. The same classroom. Passing you in a corridor and pretending I did not know you. The way a single look could carry a whole conversation. And the letters. I am sorry I destroyed them. At the time, I was only thinking about keeping you safe.</p>
+        <p>I miss 5 PM. I miss climbing up to that terrace, hearing the call connect, and hearing you say, “let me tell you something.” I miss the sound of your day, told in too much detail, and me wanting more of it.</p>
+        <p>I know I have not always been perfect. There were times I made mistakes, times I made things difficult, and moments when I probably made you feel things you never deserved to feel. You still gave me a place in your life. I do not think I will ever be able to fully explain what that means to me.</p>
+        <p>Finding you again was the best thing that happened after that long silence. One message. That is all it took to bring everything back.</p>
+        <p>I do not know exactly what our future looks like yet. I know what I want it to look like: you, finished with your studies, doing nursing the way you wanted to. Me, beside you through the parts that are not exciting. Both of us a little better than we were last year.</p>
+        <p>So here is what I can promise, honestly. I will keep trying. I will listen more than I talk. I will grow with you, and not away from you. And on the days you cannot carry things, I will hold them for a while.</p>
+        <p class="fl-sign">Yours, always<br />Ameen</p>
+      </article>
+
+      <p class="final-date reveal">08.03.2022</p>
+      <p class="final-sub reveal"><em>And still, my favourite story is ours.</em></p>
+
+      <p class="final-ml reveal" lang="ml">എന്നും നിന്റെ എം എസ്</p>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-foot">
+  <p>A Thousand Little Moments · made at home, for Shehina.</p>
+</footer>
+
+<div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Photograph" hidden>
+  <button class="lb-close" id="lbClose" type="button" aria-label="Close">✕</button>
+  <button class="lb-nav lb-prev" id="lbPrev" type="button" aria-label="Previous photograph">‹</button>
+  <button class="lb-nav lb-next" id="lbNext" type="button" aria-label="Next photograph">›</button>
+  <figure class="lb-figure">
+    <img id="lbImage" alt="" />
+    <figcaption id="lbCaption"></figcaption>
+  </figure>
+</div>
+
+<audio id="audio" loop preload="auto" playsinline></audio>
+
+<script src="js/config.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
