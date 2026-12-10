@@ -26,6 +26,11 @@ const CONFIG = {
       src: "images/tenth-standard.jpg",
       alt: "Tenth standard, school tour photograph",
       caption: "Tenth standard. The school tour day."
+    },
+    "beach-photo": {
+      src: "images/image5.jpeg",
+      alt: "Tenth standard, school tour photograph",
+      caption: "Tenth standard. The beach tour day."
     }
   },
 
@@ -62,7 +67,10 @@ const CONFIG = {
     { src: "images/tenth-standard.jpg", alt: "Tenth standard school tour", caption: "Tenth standard, on the school tour." },
     { src: "images/meeting-01.webp", alt: "Ameen and Shehina", caption: "The two of us, one ordinary day." },
     { src: "images/meeting-02.webp", alt: "Ameen and Shehina", caption: "You, leaning in. Me, not hiding the smile." },
-    { src: "images/meeting-03.webp", alt: "Ameen and Shehina", caption: "Somewhere between school and now." }
+    { src: "images/meeting-03.webp", alt: "Ameen and Shehina", caption: "Somewhere between school and now." },
+    { src: "images/image1.png", alt: "Ameen and Shehina", caption: "The two of us, one ordinary day." },
+    { src: "images/image3.png", alt: "Ameen and Shehina", caption: "Somewhere between school and now." },
+
   ],
 
   /* ---- meetings (chapter seven): same idea, add a line ---- */
